@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:45:13.379872+00:00",
+  "generated_at": "2026-12-04T06:28:40.545456+00:00",
   "row_count": 124,
   "description": "Daily CTL/ATL/TSB training load metrics. CTL = 42-day EWMA fitness. ATL = 7-day EWMA fatigue. TSB = CTL - ATL (form). TSS derived from WHOOP strain (0-21) normalized to 0-100.",
   "rows": [
